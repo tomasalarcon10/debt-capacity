@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debt capacity calculator</title>
+<style>
+:root{--navy:#1E2761;--ink:#1F2430;--muted:#5B6475;--line:#E3E7EE;--bg:#F7F8FB;--green:#1E7F5C;--red:#B3412E}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Calibri,"Segoe UI",Arial,sans-serif}
+header{background:var(--navy);color:#fff;padding:22px 32px}header h1{margin:0;font-family:Cambria,Georgia,serif;font-size:28px}
+header p{margin:6px 0 0;color:#CADCFC;font-size:14px;max-width:1100px}
+.wrap{padding:20px 32px;display:grid;grid-template-columns:320px 1fr;gap:18px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px}
+h2{font-family:Cambria,Georgia,serif;color:var(--navy);font-size:18px;margin:0 0 10px}
+.f{margin:0 0 12px;font-size:13px}.f label{display:flex;justify-content:space-between}.f input[type=range]{width:100%}.f b{color:var(--navy)}
+select{font:inherit;padding:5px;border:1px solid #C9CFDA;border-radius:6px;width:100%}
+button{font:inherit;font-size:13px;padding:6px 10px;border:none;border-radius:6px;background:var(--navy);color:#fff;cursor:pointer;margin:0 6px 6px 0}
+button.off{background:#C9CFDA;color:var(--ink)}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.k .v{font-family:Cambria,Georgia,serif;font-size:26px;font-weight:700;color:var(--navy)}.k .s{color:var(--muted);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:13px}th{background:var(--navy);color:#fff;padding:6px 7px;text-align:right}
+th:first-child,td:first-child{text-align:left}td{padding:5px 7px;border-bottom:1px solid var(--line);text-align:right}
+tr.win td{background:#EAF5EF;font-weight:700}.na{color:#B0B6C3}.note{color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header><h1>Debt capacity calculator</h1>
+<p>How much debt can each company carry without breaking its covenants? The interest rate moves with the synthetic rating (Damodaran's coverage table), so more debt means a higher rate. The answer is the largest debt where every covenant still holds.</p></header>
+<div class="wrap">
+ <div>
+  <div class="card"><h2>Company</h2><select id="sel"></select><p class="note" id="info"></p></div>
+  <div class="card" style="margin-top:14px"><h2>Covenant package</h2><div id="pre"></div>
+   <div id="cov"></div></div>
+  <div class="card" style="margin-top:14px"><h2>Stress</h2>
+   <div class="f"><label>EBITDA shock <b id="esv"></b></label><input id="es" type="range" min="-0.6" max="0.3" step="0.05" value="0"></div>
+   <div class="f"><label>Rate shock <b id="rsv"></b></label><input id="rs" type="range" min="-0.02" max="0.05" step="0.0025" value="0"></div></div>
+ </div>
+ <div>
+  <div class="card kp" id="kp"></div>
+  <div class="card" style="margin-top:14px"><h2>How the answer is found</h2><div id="tbl"></div>
+   <p class="note">Each row assumes the company lands in that rating: its rate is risk-free + country premium + the rating's spread. Each covenant gives a ceiling on debt at that rate; the lowest ceiling is the most debt allowed. The row only counts if that debt really produces an EBIT cover inside the rating's band. The capacity is the highest valid row (shaded).</p></div>
+ </div>
+</div>
+<script>
+const D=__DATA__;const R=D.rows,RAT=D.rat;const $=id=>document.getElementById(id);
+const m=(v,c)=>`${c} ${(v/1e9).toLocaleString(undefined,{maximumFractionDigits:1})}bn`;
+let cv={};let pkSel=null;
+function solve(r,c,es,rs){const ebitda=r.ebitda*(1+es),ebit=r.ebit+r.ebitda*es,cfads=ebitda-r.capex-r.tax*Math.max(ebit,0);
+ const floor=c.floor?RAT.findIndex(b=>b.rating===c.floor):0;const rows=[];let best={d:0,k:null,bind:"no feasible debt",r:null};
+ RAT.forEach((b,k)=>{const rate=r.br+b.spread+rs;const row={b,rate,caps:{}};if(ebit<=0||k<floor||b.lo<=0){row.valid=false;rows.push(row);return}
+  row.caps["rate step"]=ebit/(b.lo*rate);if(c.max_leverage!=null)row.caps["debt / EBITDA"]=c.max_leverage*ebitda;
+  if(c.min_icr!=null)row.caps["interest cover"]=ebitda/(c.min_icr*rate);if(c.min_dscr!=null)row.caps["debt service cover"]=Math.max(cfads,0)/(c.min_dscr*(rate+1/D.T));
+  let bind=null,d=Infinity;for(const [k2,v] of Object.entries(row.caps)){if(v<d){d=v;bind=k2}}
+  const lower=ebit/(b.hi*rate);row.d=d;row.valid=d>lower;if(bind==="rate step"&&k===floor&&c.floor)bind="rating floor";row.bind=bind;
+  if(row.valid&&d>0&&d>=best.d)best={d,k,bind,r:rate};rows.push(row)});return{best,rows,ebitda}}
+function preset(pk){const p=D.pk[pk];cv={max_leverage:p.max_leverage,min_icr:p.min_icr,min_dscr:p.min_dscr,floor:p.floor};pkSel=pk;ui();draw()}
+const C=[["max_leverage","Max debt / EBITDA",1,8,0.25,v=>v.toFixed(2)+"x"],["min_icr","Min EBITDA / interest",1,8,0.25,v=>v.toFixed(2)+"x"],["min_dscr","Min debt service cover",0.8,2.5,0.05,v=>v.toFixed(2)+"x"]];
+function ui(){$("pre").innerHTML=Object.entries(D.pk).map(([k,p])=>`<button class="${pkSel===k?"":"off"}" data-p="${k}">${p.label}</button>`).join("")+`<p class="note">${pkSel?D.pk[pkSel].note:"Custom package."}</p>`;
+ document.querySelectorAll("#pre button").forEach(b=>b.onclick=()=>preset(b.dataset.p));
+ $("cov").innerHTML=C.map(([k,l,mn,mx,st,f])=>`<div class="f"><label><span><input type="checkbox" data-k="${k}" ${cv[k]!=null?"checked":""}> ${l}</span><b id="v_${k}">${cv[k]!=null?f(cv[k]):"off"}</b></label><input type="range" min="${mn}" max="${mx}" step="${st}" value="${cv[k]??mn}" data-r="${k}"></div>`).join("")+
+ `<div class="f"><label>Rating floor</label><select id="fl"><option value="">none</option>${RAT.slice().reverse().filter(b=>b.lo>0).map(b=>`<option ${cv.floor===b.rating?"selected":""}>${b.rating}</option>`).join("")}</select></div>`;
+ document.querySelectorAll("#cov input[type=checkbox]").forEach(i=>i.onchange=e=>{const k=e.target.dataset.k;cv[k]=e.target.checked?+document.querySelector(`input[data-r="${k}"]`).value:null;pkSel=null;ui();draw()});
+ document.querySelectorAll("#cov input[type=range]").forEach(i=>i.oninput=e=>{const k=e.target.dataset.r;cv[k]=+e.target.value;pkSel=null;document.querySelector(`input[data-k="${k}"]`).checked=true;$("v_"+k).textContent=C.find(x=>x[0]===k)[5](cv[k]);draw()});
+ $("fl").onchange=e=>{cv.floor=e.target.value||null;pkSel=null;ui();draw()}}
+const M_=R.filter(r=>r.s==="m").sort((a,b)=>a.n.localeCompare(b.n)),X=R.filter(r=>r.s!=="m").sort((a,b)=>a.n.localeCompare(b.n));
+$("sel").innerHTML=`<optgroup label="Modelled (${M_.length})">${M_.map(r=>`<option value="${r.t}">${r.n} (${r.t})</option>`).join("")}</optgroup><optgroup label="Not modelled (${X.length})">${X.map(r=>`<option value="${r.t}">${r.n} (${r.t})</option>`).join("")}</optgroup>`;
+$("sel").value=D.featured;
+function draw(){const r=R.find(x=>x.t===$("sel").value);const es=+$("es").value,rs=+$("rs").value;$("esv").textContent=(es*100).toFixed(0)+"%";$("rsv").textContent=(rs*1e4).toFixed(0)+"bp";
+ if(r.s!=="m"){$("info").textContent="";$("kp").innerHTML=`<div style="grid-column:span 4">${r.reason}</div>`;$("tbl").innerHTML="";return}
+ $("info").textContent=`EBITDA ${m(r.ebitda,r.cur)}, debt today ${m(r.debt,r.cur)} (${(r.debt/r.ebitda).toFixed(2)}x), synthetic rating today ${r.rating}.`;
+ const s=solve(r,cv,es,rs),b=s.best;const head=b.d-r.debt;
+ $("kp").innerHTML=`<div class="k"><div class="v">${m(b.d,r.cur)}</div><div class="s">Debt capacity ($${(b.d/r.fx/1e9).toFixed(1)}bn)</div></div>
+ <div class="k"><div class="v">${(b.d/s.ebitda).toFixed(2)}x</div><div class="s">Capacity / EBITDA (after shock)</div></div>
+ <div class="k"><div class="v" style="color:${head>=0?"var(--green)":"var(--red)"}">${m(head,r.cur)}</div><div class="s">Headroom vs. today's debt</div></div>
+ <div class="k"><div class="v" style="font-size:20px">${b.bind}</div><div class="s">Binding test; rating at capacity ${b.k==null?"none":RAT[b.k].rating}, rate ${b.r==null?"n/a":(b.r*100).toFixed(2)+"%"}</div></div>`;
+ const tests=["rate step","debt / EBITDA","interest cover","debt service cover"];
+ $("tbl").innerHTML=`<table><tr><th>Rating</th><th>EBIT cover band</th><th>Rate</th>${tests.map(t=>`<th>${t} ceiling</th>`).join("")}<th>Allowed debt</th><th>Valid</th></tr>${s.rows.slice().reverse().map((x,i)=>`<tr class="${b.k!==null&&RAT[b.k]===x.b?"win":""}"><td>${x.b.rating}</td><td>${x.b.lo<=-1000?"below 0.2":x.b.lo.toFixed(2)+(x.b.hi>=1000?"+":"-"+x.b.hi.toFixed(2))}</td><td>${(x.rate*100).toFixed(2)}%</td>${tests.map(t=>`<td>${x.caps[t]==null?'<span class="na">-</span>':(x.caps[t]/1e9).toFixed(1)}</td>`).join("")}<td>${x.d==null?"":(x.d/1e9).toFixed(1)}</td><td>${x.valid?"yes":'<span class="na">no</span>'}</td></tr>`).join("")}</table>`}
+["es","rs"].forEach(id=>$(id).oninput=draw);$("sel").onchange=draw;preset("leveraged_loan");
+</script>
+</body>
+</html>

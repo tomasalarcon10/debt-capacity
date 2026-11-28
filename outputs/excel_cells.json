@@ -1,0 +1,1598 @@
+{
+ "NVDA": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "INTC": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "TSM": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "005930.KS": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "000660.KS": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "ASML": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "MSFT": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "ORCL": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "IBM": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "PLTR": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "SAP": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "TCS.NS": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "V": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "MA": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "GOOGL": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "META": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "AMZN": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "NFLX": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "SPOT": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "0700.HK": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "BABA": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "PDD": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "MELI": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "AAPL": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "SONY": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "TSLA": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "TM": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "RACE": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "ITX.MC": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "MC.PA": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "DIS": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "PFE": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "AZN": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "NVS": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "NVO": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "KO": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "OR.PA": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "XOM": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "CVX": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "PBR": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "EC": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "SHEL": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "TTE": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "BP": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "2222.SR": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "0857.HK": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "RELIANCE.NS": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "BHP": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "VALE": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "2010.SR": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "GE": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "SIE.DE": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "AIR.PA": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "AMX": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "7010.SR": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "2082.SR": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ },
+ "EMAAR.AE": {
+  "bank_loan": {
+   "capacity": "'Bank loan'!B27",
+   "rating": "'Bank loan'!B29",
+   "rate": "'Bank loan'!B30",
+   "binding": "'Bank loan'!B31",
+   "headroom": "'Bank loan'!B32"
+  },
+  "leveraged_loan": {
+   "capacity": "'Leveraged loan'!B27",
+   "rating": "'Leveraged loan'!B29",
+   "rate": "'Leveraged loan'!B30",
+   "binding": "'Leveraged loan'!B31",
+   "headroom": "'Leveraged loan'!B32"
+  },
+  "investment_grade": {
+   "capacity": "'Investment grade'!B27",
+   "rating": "'Investment grade'!B29",
+   "rate": "'Investment grade'!B30",
+   "binding": "'Investment grade'!B31",
+   "headroom": "'Investment grade'!B32"
+  },
+  "current": {
+   "rating": "Current!B21",
+   "rate": "Current!B22",
+   "leverage": "Current!B23"
+  }
+ }
+}
